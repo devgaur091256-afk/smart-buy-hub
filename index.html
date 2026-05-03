@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Buy Hub</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+    }
+
+    header {
+      background: linear-gradient(90deg, #111827, #1e3a8a);
+      padding: 20px;
+      text-align: center;
+      font-size: 32px;
+      font-weight: bold;
+      
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #cbd5e1;
+    }
+
+    .products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+    
+
+    .products h2 {
+      margin-bottom: 20px;
+      text-align: center;
+      font-size: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+   .card {
+    background: #1e2b45;
+    border-radius: 24px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: 0.3s;
+    max-width: 360px;
+    margin: 0 auto;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+}
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+    .tag {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff6b00, #ff914d);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 18px rgba(255,107,0,0.3);
+}
+
+.price {
+    color: #2ee66b;
+    font-size: 34px;
+    font-weight: bold;
+    margin: 12px 0 8px;
+}
+
+.deal {
+    display: inline-block;
+    background: rgba(255, 213, 74, 0.15);
+    color: #ffd54a;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    border: 1px solid rgba(255, 213, 74, 0.35);
+}
+
+  .card img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 12px;
+    margin: 20px auto 15px;
+    display: block;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+    .card h3 {
+      margin: 15px 0 10px;
+      font-size: 22px;
+    }
+
+    .card p {
+      color: #22c55e;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 18px;
+      background: #22c55e;
+      color: black;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #16a34a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      margin-top: 30px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🔥 Smart Buy Hub</header>
+
+  <section class="hero">
+    <h1>Best Amazon Deals in One Place</h1>
+    <p>Find trending products, gadgets, home items and more!</p>
+  </section>
+
+  <section class="products">
+    <h2>Top Products</h2>
+   <div class="card">
+    <div class="tag">🔥 Best Seller</div>
+    <img src="https://m.media-amazon.com/images/I/51DSjZ8at1L._SL1200_.jpg" alt="pTron Bassbuds Rogue">
+    <h3>pTron Bassbuds Rogue</h3>
+    <p class="price">₹697</p>
+    <p class="deal">⚡ Limited Time Deal</p>
+    <a href="https://amzn.to/4dbDqAJ" target="_blank" class="btn">Buy on Amazon</a>
+</div>
+
+      <div class="card">
+  <img src="ptron-indie.jpg" alt="pTron Bassbuds Indie">
+  <h3>pTron Bassbuds Indie</h3>
+  <p>₹599</p>
+  <div class="deal-tag">🎧 Budget Pick</div>
+  <a href="https://amzn.to/4taWNP7" target="_blank" class="btn">Buy on Amazon</a>
+</div>
+     <div class="card">
+  <div class="deal-tag">🔥 Amazon's Choice</div>
+  <img src="hoppup-xo6.jpg" alt="HOPPUP Xo6">
+  <h3>HOPPUP Xo6 Gaming Earbuds</h3>
+  <p>₹799</p>
+  <div class="deal-tag">🎮 35ms Ultra Low Latency</div>
+  <a href="https://amzn.to/47rwhIR" target="_blank" class="btn">Buy on Amazon</a>
+</div>
+  </section>
+
+  <footer>
+    © 2026 Smart Buy Hub | Affiliate Product Website
+  </footer>
+
+</body>
+</html>
